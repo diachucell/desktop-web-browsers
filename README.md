@@ -44,7 +44,7 @@ A curated collection of the browsers named starting from A.
 | [Aloha Browser](https://alohabrowser.com/) | WebKit, Blink | Windows, macOS, Linux | Fast, free, full-featured browser |
 | [AMP Browser](https://ampbrowser.com/) | Chromium | Windows, Ubuntu | Open source, accelerates web browsing |
 | [AOL Shield Pro Browser](https://www.aol.com/products/browsers/shield-pro) | Chromium | Windows | Enhanced safety features help keep you protected from hackers, malware and scam websites. |
-| [Arc Browser](https://arc.net/) | Blink, V8 | Windows, macOS | Revolutionary, user-centric browser |
+| [Arc Browser](https://arc.net/) | Blink, V8 | Windows, macOS | Revolutionary, user-centric browser **[Discontinued]** |
 | [Arctic Fox Web Browser](https://github.com/rmottola/Arctic-Fox) | Goana, SpiderMonkey | Mac OS X 10.6+, Linux, BSD, Windows XP | Fork of Pale Moon 27.9.4 |
 | [Argus](https://argusbrowser.io) | - | macOS | The AI-powered browser built for speed and privacy. |
 | [ArtisBrowser](https://artistscope.com/artisbrowser/artisbrowser-download.asp) | Gecko | Windows | Standalone application |
@@ -549,8 +549,10 @@ A curated collection of browsers named starting from Y.
 |--------------|--------|-------------------|-------------|
 | <a id="Y"></a> [Y8 Browser](https://www.y8.com/download-app) | Blink | Windows, macOS, Linux | Browser for playing all games, including Flash games. |
 | [Yaeb Browser](https://github.com/bengl/yaeb) | Electron | Windows, macOS, Linux | Minimalist Electron-based browser with API for webview manipulation. |
+| [YAB Browser](https://yetanotherbrowser.com/) | Electron + Webkit (iOS) | MacOS | Arc Browser alternative with (optional) AI integration and vertical tabs. |
 | [Yalqen](https://github.com/YSamed/yalqen) | Electron | macOS, Windows (preview) | Open-source developer browser with vertical tabs, a keyboard-first command bar and built-in ad blocking. |
 | [Yandex Browser](https://browser.yandex.com/) | Blink | Windows, macOS, Linux | Freeware browser by Yandex, based on Chromium. |
+| [YARC Browser](https://www.yenebeb.nl/yarc) | Electron | Windows, macOS, Linux | Alternative to Arc Browser with vertical tabs. Respects your privacy, no account needed. Free and Open Source. |
 
 ---
 
