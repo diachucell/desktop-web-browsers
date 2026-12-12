@@ -139,6 +139,7 @@ A curated collection of browsers named starting from D.
 | [Decentr Browser](https://decentr.net/) | WebKit, Blink | Windows, macOS, Linux | Web3 blockchain/metaverse browser |
 | [Den Browser](https://den.nekonata.dev/) | - | macOS | Web and terminal work, the Niri way |
 | [Dezor](https://www.dezor.net/) | Chromium | Windows, macOS, Linux | Browser including VPN & Adblocker |
+| [Dew Browser](https://dewbrowser.com/) | Webkit | macOS **(Windows and Linux version coming soon)** | Alternative to Arc Browser with AI intergration (can be turned off). Same creator of SigmaOS. |
 | [Dia](https://www.diabrowser.com/) | Chromium | Windows, macOS, Linux | AI won't exist as an app. Or a button. We believe it'll be an entirely new environment — built on top of a web browser. **[Coming Soon]** |
 | [Dillo Browser](https://dillo-browser.github.io/) | Proprietary | Linux, BSD, OS X, FreeDOS | Multi-platform graphical web browser |
 | [Dissenter Browser](https://github.com/gab-ai-inc/defiant-browser) | Chromium | Windows, macOS, Linux | Blocks Big Tech ads and trackers |
@@ -422,7 +423,7 @@ A curated collection of browsers named starting from S.
 | [Santa Browser](https://www.santabrowser.com/) | Chromium | Windows, macOS | The Browser That Keeps Giving |
 | [SeaLion](https://github.com/wicknix/SeaLion) | Gecko | macOS | Web browser for Mac OS X and Linux |
 | [SeaMonkey Browser](https://www.seamonkey-project.org/) | Gecko, SpiderMonkey | Windows, macOS, Linux | Free web browser suite |
-| [Search](https://officecommun.com/search) | WebKit | macOS | A small, fast WebKit browser with chrome extensions support |
+| [Search Browser](https://officecommun.com/search) | WebKit | macOS | A small, fast WebKit browser with chrome extensions support |
 | [SEOBrowse](https://seobrowse.com/) | Chromium | Windows, macOS | Browse search results for any location |
 | [Servo Tech Demo](https://servo.org/download/) | Servo | Windows, macOS, Linux | Browser based on Mozilla's Servo web rendering engine |
 | [Seznam.cz](https://www.seznam.cz/prohlizec) | Blink | Windows, macOS | Web browser by czech search engine |
@@ -431,7 +432,7 @@ A curated collection of browsers named starting from S.
 | [Sidekick Browser](https://www.meetsidekick.com/) | Blink | Windows, macOS, Linux | Privacy browser for focus and time-saving **[Discontinued]** |
 | [Sielo Browser](https://sielo.app/en/index.html) | Blink | Windows, macOS, Linux | Traditional web browser with tab spaces functionality. **[Archived]** |
 | [Sigma AI Browser](https://www.sigmabrowser.com/) | WebKit | macOS | AI-First Agentic Browser that works for you. |
-| [SigmaOS Browser](https://beta.sigmaos.com/) | WebKit+ | macOS | Offers split screen for easy multitasking. |
+| [SigmaOS Browser](https://beta.sigmaos.com/) | WebKit+ | macOS | Offers split screen for easy multitasking. **[Discontinued]** |
 | [Sizzy](https://sizzy.co/) | Chromium | Windows, macOS, Linux | Development-focused browser with modern CI/CD-like features. |
 | [Skye](https://github.com/skyebrowser/skye) | Electron | Windows, Linux, macOS | Modern and feature-rich web browser. |
 | [slashB](https://slashb.app/) | Chromium | Windows, Linux, macOS | Allows testing responsive websites on multiple screens simultaneously. |
